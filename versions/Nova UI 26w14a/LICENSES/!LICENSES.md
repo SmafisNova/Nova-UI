@@ -12,6 +12,6 @@ Default Dark Mode
 Simple Voice Chat
 - Directory: format_84/assets/voicechat
 - Copyright holder: henkelmax
-- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mod in this project, provided that no original mod icons or logos are included.
+- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mods in this project, as long as no original mod icons or logos are included.
 - Permission evidence: [Discord > Simple Voice Chat > #support-threats > Support thread for smafisnova](https://discord.com/channels/854659575324344340/1497237531169915011)
 - Source: https://github.com/henkelmax/simple-voice-chat

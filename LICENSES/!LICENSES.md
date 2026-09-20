@@ -212,7 +212,9 @@ Bundles Beyond
 - Modified: Yes
 ---
 Default Dark Mode
-- Directories: format_76-84/assets/minecraft/shaders/core/rendertype_text.fsh, rendertype_text_intensity.fsh
+- Directories: 
+  - format_76-84/assets/minecraft/shaders/core/rendertype_text.fsh, rendertype_text_intensity.fsh
+  - format_93-97/assets/minecraft/shaders/core/text.fsh
 - Source: https://github.com/nebuIr/Default-Dark-Mode
 - Modified: Yes
 ---
@@ -239,84 +241,84 @@ ReplayMod
 Axiom
 - Directory: assets/axiom
 - Copyright holder: Moulberry
-- Granted permissions: Permission has been granted to use and redistribute Axiom assets, including modified versions of those assets, within a non-commercial dark mode resource pack distributed on Modrinth.
+- Granted permissions: Permission has been granted to use and redistribute Axiom assets, including modified versions, within this project.
 - Permission evidence: [Discord > Axiom > #support > Can I add Axiom support to my resource pack?](https://discord.com/channels/1123229768087777330/1504843195811495996)
 - Source: https://modrinth.com/mod/axiom
 ---
 Bartering Station
 - Directory: assets/barteringstation
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Source: https://github.com/Fuzss/bartering-station
 ---
 Camera Mod
 - Directory: assets/camera
 - Copyright holder: henkelmax
-- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mod in this project, provided that no original mod icons or logos are included.
+- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mods in this project, as long as no original mod icons or logos are included.
 - Permission evidence: [Discord > Simple Voice Chat > #support-threats > Support thread for smafisnova](https://discord.com/channels/854659575324344340/1497237531169915011)
 - Source: https://github.com/henkelmax/camera
 ---
 Camera Utils
 - Directory: assets/camerautils
 - Copyright holder: henkelmax
-- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mod in this project, provided that no original mod icons or logos are included.
+- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mods in this project, as long as no original mod icons or logos are included.
 - Permission evidence: [Discord > Simple Voice Chat > #support-threats > Support thread for smafisnova](https://discord.com/channels/854659575324344340/1497237531169915011)
 - Source: https://github.com/henkelmax/camera-utils
 ---
 Corpse
 - Directory: assets/corpse
 - Copyright holder: henkelmax
-- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mod in this project, provided that no original mod icons or logos are included.
+- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mods in this project, as long as no original mod icons or logos are included.
 - Permission evidence: [Discord > Simple Voice Chat > #support-threats > Support thread for smafisnova](https://discord.com/channels/854659575324344340/1497237531169915011)
 - Source: https://github.com/henkelmax/corpse
 ---
 Easy Anvils
 - Directory: assets/easyanvils
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Source: https://github.com/Fuzss/easy-anvils
 ---
 Easy Magic
 - Directory: assets/easymagic
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Source: https://github.com/Fuzss/easy-magic
 ---
 Easy Shulker Boxes
 - Directory: assets/easyshulkerboxes
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Source: https://github.com/Fuzss/easy-shulker-boxes
 ---
 Item Interactions
 - Directories: assets/iteminteractions, assets/iteminteractionscore
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Sources: https://github.com/Fuzss/item-interactions, https://github.com/Fuzss/iteminteractionscore
 ---
 Name Tag Upgrade
 - Directory: assets/nametagupgrade
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Source: https://github.com/Fuzss/name-tag-upgrade
 ---
 Overflowing Bars
 - Directory: assets/overflowingbars
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Source: https://github.com/Fuzss/overflowingbars
 ---
 Puzzles API
 - Directory: assets/puzzlesapi
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Source: https://github.com/Fuzss/puzzlesapi
 ---
@@ -330,21 +332,21 @@ RP Renames
 Simple Voice Chat
 - Directory: assets/voicechat
 - Copyright holder: henkelmax
-- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mod in this project, provided that no original mod icons or logos are included.
+- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mods in this project, as long as no original mod icons or logos are included.
 - Permission evidence: [Discord > Simple Voice Chat > #support-threats > Support thread for smafisnova](https://discord.com/channels/854659575324344340/1497237531169915011)
 - Source: https://github.com/henkelmax/simple-voice-chat
 ---
 Statue Menus
 - Directory: assets/statuemenus
 - Copyright holder: fuzs
-- Granted permissions: Permission has been granted to add support for a dark mode resource pack to all projects containing a GUI, regardless of the restrictions in the LICENSE-ASSETS.md files.
+- Granted permissions: Permission has been granted to add support for this project to all mods containing a GUI, regardless of the restrictions of the LICENSE-ASSETS.md files.
 - Permission evidence: [Discord > Luna Pixel Studios > #fuzs-projects at 2026-06-27, 07:46](https://discord.com/channels/790272037578473512/917550806922846299/1520301812782207017)
 - Source: https://github.com/Fuzss/statue-menus
 ---
 Trade Cycling
 - Directory: assets/trade_cycling
 - Copyright holder: henkelmax
-- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mod in this project, provided that no original mod icons or logos are included.
+- Granted permissions: Permission was granted by the copyright holder to include and redistribute support for their mods in this project, as long as no original mod icons or logos are included.
 - Permission evidence: [Discord > Simple Voice Chat > #support-threats > Support thread for smafisnova](https://discord.com/channels/854659575324344340/1497237531169915011)
 - Source: https://github.com/henkelmax/trade-cycling
 # Other Licenses
