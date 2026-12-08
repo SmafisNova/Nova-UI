@@ -41,7 +41,7 @@ void main() {
         && (color.g > 0.2479 && color.g < 0.28)
         && (color.b > 0.2479 && color.b < 0.28))
     {
-        color = vec4(1.0, 1.0, 1.0, 1.0);
+        color = vec4(0.71372, 0.71633, 0.85893, 1);
     }
     fragColor = color;
 #else

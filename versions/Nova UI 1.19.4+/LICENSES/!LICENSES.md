@@ -1,5 +1,5 @@
 # MIT License
-Armor Hud
+Armor Hud by SaolGhra
 - Directory: assets/armor_hud
 - Source: https://github.com/SaolGhra/Armor-Hud
 ---
@@ -121,24 +121,24 @@ Cherished Worlds
 - Directory: assets/cherishedworlds
 - Source: https://github.com/illusivesoulworks/cherishedworlds
 - Modified by: SmafisNova
-- Last modified: 2026-04-29
+- Last modified: 2026-12-07
 ---
 Raised
 - Directory: assets/raised
 - Source: https://github.com/yurisuika/Raised
 - Modified by: SmafisNova
-- Last modified: 2026-04-21
+- Last modified: 2026-12-07
 # GNU Lesser General Public License v3.0 only
 Chat Patches
 - Directory: assets/chatpatches
 - Source: https://github.com/mrbuilder1961/ChatPatches
 - Modified by: SmafisNova
-- Last modified: 2026-06-12
+- Last modified: 2026-12-07
 Cloth Config API
 - Directory: assets/cloth-config2
 - Source: https://github.com/shedaniel/cloth-config
 - Modified by: SmafisNova
-- Last modified: 2026-05-03
+- Last modified: 2026-12-07
 ---
 Distant Horizons
 - Directory: assets/distanthorizons
@@ -156,19 +156,19 @@ Entity Model Features
 - Directory: assets/entity_features
 - Source: https://github.com/Traben-0/Entity_Model_Features
 - Modified by: SmafisNova
-- Last modified: 2026-02-12
+- Last modified: 2026-07-12
 ---
 Entity Sound Features
 - Directory: assets/entity_features
 - Source: https://github.com/Traben-0/entity_sound_features
 - Modified by: SmafisNova
-- Last modified: 2026-02-12
+- Last modified: 2026-07-12
 ---
 Entity Texture Features
 - Directory: assets/entity_features
 - Source: https://github.com/Traben-0/Entity_Texture_Features
 - Modified by: SmafisNova
-- Last modified: 2026-02-12
+- Last modified: 2026-07-12
 ---
 Litematica
 - Directory: assets/litematica
@@ -198,7 +198,7 @@ Capes
 - Directory: assets/capes
 - Source: https://github.com/CaelTheColher/Capes
 - Modified by: SmafisNova
-- Modified on: 2026-04-23
+- Modified on: 2026-11-29
 # Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
 AppleSkin
 - Directory: assets/appleskin

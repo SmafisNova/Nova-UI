@@ -14,7 +14,7 @@ in vec2 texCoord0;
 out vec4 fragColor;
 
 const float VANILLA_TEXT_COLOR = float(0x404040);
-const float NEW_TEXT_COLOR = float(0xffffff);
+const float NEW_TEXT_COLOR = float(0xdcdcee);
 
 void main() {
     vec4 color = texture(Sampler0, texCoord0).rrrr * vertexColor * ColorModulator;

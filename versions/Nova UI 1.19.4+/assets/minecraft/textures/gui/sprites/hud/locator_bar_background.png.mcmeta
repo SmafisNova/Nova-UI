@@ -5,8 +5,8 @@
             "width": 12,
             "height": 5,
             "border": {
-                "left": 5,
-                "right": 5,
+                "left": 2,
+                "right": 2,
                 "top": 1,
                 "bottom": 1
             }

@@ -43,7 +43,7 @@ vec4 calculateFinalColor(vec4 color) {
 
 #ifdef IS_GUI
 const float VANILLA_TEXT_COLOR = float(0x404040);
-const float NEW_TEXT_COLOR = float(0xffffff);
+const float NEW_TEXT_COLOR = float(0xdcdcee);
 #endif
 
 void main() {
