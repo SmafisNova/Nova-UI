@@ -15,8 +15,8 @@ These are all of the mods currently supported since of the newest version of thi
 |Mod|26.3|26.2|26.1|1.21|1.20|1.19|
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
 |[AppleSkin](https://modrinth.com/project/EsAfCjCV)|✓|✓|✓|✓|✓|✓|
-|[Armor Hud by SaolGhra](https://modrinth.com/project/AghHBZC5)||✓|✓|✓|✓|✕|
-|[Armor Hud by Mcjunky33](https://modrinth.com/project/nqagUeq9)||✓|✓|✓|✕|✕|
+|[Armor Hud by SaolGhra](https://modrinth.com/project/AghHBZC5)|✓|✓|✓|✓|✓|✕|
+|[Armor Hud by Mcjunky33](https://modrinth.com/project/nqagUeq9)|✓|✓|✓|✓|✕|✕|
 |[Armor Statues](https://modrinth.com/project/bbGCtEvb)||✓|✓|✓|✓|✕|
 |[Auth Me](https://modrinth.com/project/yjgIrBjZ)|✓|✓|✓|✓|✓|✓|
 |[Axiom](https://modrinth.com/project/N6n5dqoA)|✓|✓|✓|✓|✓|✕|

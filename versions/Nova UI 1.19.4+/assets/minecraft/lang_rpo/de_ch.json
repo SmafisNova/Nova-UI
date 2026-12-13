@@ -5,6 +5,7 @@
         "rpo.Nova_UI.hunger": "Kei unnötigi Hungerazeigiumrandige",
             "rpo.Nova_UI.hunger.tooltip": "\"False\" aktiviert die\nverschiidene Umrandige vo de\nHungerazeigi, während \"True\"\ndie suscht unnötigi Umrandige\nentfernt.",
         "rpo.Nova_UI.cursor": "Muuszeigerstil",
+            "rpo.Nova_UI.cursor.tooltip": "Wechsle zwischet verschiedeni\nCursor-Stile vo de Mod\nCursors Extended.",
             "rpo.Nova_UI.cursor.white": "Wiiss",
             "rpo.Nova_UI.cursor.black": "Schwarz",
             "rpo.Nova_UI.cursor.brown": "Bruun",

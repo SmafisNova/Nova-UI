@@ -4,7 +4,7 @@
 		"supported_formats": [15, 2147483647],
 		"min_format": 15,
 		"max_format": 2147483647,
-        "description": "§7• Nova UI 2026.10 \n§7• By §dSmafisNova"
+        "description": "§7• Nova UI 2026.10.1 \n§7• By §dSmafisNova"
 	},
 	"overlays": {
 		"entries": [
@@ -55,6 +55,12 @@
 				"formats": [93, 97],
 				"min_format": 93,
 				"max_format": 97
+			},
+			{
+				"directory": "format_102-104",
+				"formats": [102, 104],
+				"min_format": 102,
+				"max_format": 104
 			},
 			{
 				"directory": "format_30",

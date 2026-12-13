@@ -1,18 +1,18 @@
 {
     "condition": "cursor.white",
     "fallback": [
-        "assets/minecraft-cursor/rpo/textures/cursors/black/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/brown/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/red/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/orange/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/yellow/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/lime/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/green/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/cyan/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/light_blue/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/blue/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/purple/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/magenta/shift.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/pink/shift.png"
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/black/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/brown/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/red/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/orange/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/yellow/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/lime/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/green/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/cyan/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/light_blue/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/blue/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/purple/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/magenta/shift.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/pink/shift.png"
     ]
 }

@@ -5,6 +5,7 @@
         "rpo.Nova_UI.hunger": "No Unnecessary Hunger Bar Outlines",
             "rpo.Nova_UI.hunger.tooltip": "\"False\" enables the various\nhunger bar outlines, while\n\"True\" gets rid of these\notherwise unnecessary outlines.",
         "rpo.Nova_UI.cursor": "Cursor Style",
+            "rpo.Nova_UI.cursor.tooltip": "Switch between different\ncursor styles of the mod\nCursors Extended.",
             "rpo.Nova_UI.cursor.white": "White",
             "rpo.Nova_UI.cursor.black": "Black",
             "rpo.Nova_UI.cursor.brown": "Brown",

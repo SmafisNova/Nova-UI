@@ -1,18 +1,18 @@
 {
     "condition": "cursor.white",
     "fallback": [
-        "assets/minecraft-cursor/rpo/textures/cursors/black/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/brown/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/red/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/orange/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/yellow/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/lime/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/green/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/cyan/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/light_blue/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/blue/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/purple/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/magenta/pointer.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/pink/pointer.png"
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/black/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/brown/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/red/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/orange/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/yellow/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/lime/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/green/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/cyan/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/light_blue/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/blue/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/purple/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/magenta/pointing_hand.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/pink/pointing_hand.png"
     ]
 }

@@ -215,6 +215,7 @@ Default Dark Mode
 - Directories: 
   - format_76-84/assets/minecraft/shaders/core/rendertype_text.fsh, rendertype_text_intensity.fsh
   - format_93-97/assets/minecraft/shaders/core/text.fsh
+  - format_102-104/assets/minecraft/shaders/core/text.fsh
 - Source: https://github.com/nebuIr/Default-Dark-Mode
 - Modified: Yes
 ---

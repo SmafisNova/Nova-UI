@@ -5,6 +5,7 @@
         "rpo.Nova_UI.hunger": "No Needless Hunger Ban Outlines",
             "rpo.Nova_UI.hunger.tooltip": "\"False\" enables the various\nhunger ban outlines, while\n\"True\" gets rid of these\notherwise needless outlines",
         "rpo.Nova_UI.cursor": "Mouse Runner Style",
+            "rpo.Nova_UI.cursor.tooltip": "Switch between different\nrunner styles of the mod\nCursors Extended",
             "rpo.Nova_UI.cursor.white": "White",
             "rpo.Nova_UI.cursor.black": "Black",
             "rpo.Nova_UI.cursor.brown": "Brown",

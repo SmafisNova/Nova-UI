@@ -1,18 +1,18 @@
 {
     "condition": "cursor.white",
     "fallback": [
-        "assets/minecraft-cursor/rpo/textures/cursors/black/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/brown/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/red/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/orange/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/yellow/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/lime/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/green/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/cyan/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/light_blue/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/blue/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/purple/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/magenta/crosshair.png",
-        "assets/minecraft-cursor/rpo/textures/cursors/pink/crosshair.png"
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/black/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/brown/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/red/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/orange/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/yellow/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/lime/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/green/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/cyan/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/light_blue/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/blue/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/purple/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/magenta/crosshair.png",
+        "assets/cursors_extended/rpo/textures/gui/sprites/cursors/pink/crosshair.png"
     ]
 }
